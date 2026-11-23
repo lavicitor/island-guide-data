@@ -2,12 +2,12 @@
   "meta": {
     "island": "Vis",
     "slug": "vis",
-    "generated_at": "2026-11-16T14:28:22Z",
+    "generated_at": "2026-11-23T17:01:18Z",
     "data_quality": {
       "osm_poi_count": 0,
       "ferry_routes_found": 1,
       "weather_months_complete": 12,
-      "coverage_warning": "OSM: The read operation timed out"
+      "coverage_warning": "OSM: HTTP 502 for https://overpass-api.de/api/interpreter"
     }
   },
   "identity": {
@@ -135,7 +135,7 @@
         "month": 11,
         "month_name": "November",
         "avg_temp_c": 14.1,
-        "avg_rain_days": 11.3,
+        "avg_rain_days": 11.2,
         "avg_sunshine_hours": 6.9,
         "sea_temp_c": 19.4,
         "peak_season": false

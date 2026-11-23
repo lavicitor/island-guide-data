@@ -36,4 +36,4 @@ Vis is a Croatian island in the Adriatic Sea. Before the end of World War I, the
 - **Recommended stay:** Day trip or 1 night
 
 ---
-*Data sourced from OpenStreetMap, Open-Meteo, Jadrolinija, and Wikipedia. Generated: 2026-11-16T14:28:22Z. Coverage: OSM coverage sparse.*
+*Data sourced from OpenStreetMap, Open-Meteo, Jadrolinija, and Wikipedia. Generated: 2026-11-23T17:01:18Z. Coverage: OSM coverage sparse.*

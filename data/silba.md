@@ -28,7 +28,7 @@ Silba is an island in Croatia with an area of 15 km2, northern Dalmatia, south-
 | **August** | 25.2°C | 5 | 12.6 | 26.6°C |
 | September | 22.1°C | 10 | 10.3 | 24.5°C |
 | October | 18.7°C | 8 | 8.9 | 21.5°C |
-| November | 14.2°C | 11 | 6.2 | 18.6°C |
+| November | 14.2°C | 12 | 6.1 | 18.6°C |
 | December | 11.8°C | 14 | 5.4 | 16.0°C |
 
 ## Practical Information
@@ -38,4 +38,4 @@ Silba is an island in Croatia with an area of 15 km2, northern Dalmatia, south-
 - **Recommended stay:** Day trip or 1 night
 
 ---
-*Data sourced from OpenStreetMap, Open-Meteo, Jadrolinija, and Wikipedia. Generated: 2026-11-16T14:23:16Z. Coverage: OSM coverage sparse.*
+*Data sourced from OpenStreetMap, Open-Meteo, Jadrolinija, and Wikipedia. Generated: 2026-11-23T16:57:09Z. Coverage: OSM coverage sparse.*

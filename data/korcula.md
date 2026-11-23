@@ -31,4 +31,4 @@ Korčula is a Croatian island in the Adriatic Sea. It has an area of 279 km2 (1
 - **Recommended stay:** Day trip or 1 night
 
 ---
-*Data sourced from OpenStreetMap, Open-Meteo, Jadrolinija, and Wikipedia. Generated: 2026-11-16T14:29:39Z. Coverage: OSM coverage sparse · ferry data unavailable.*
+*Data sourced from OpenStreetMap, Open-Meteo, Jadrolinija, and Wikipedia. Generated: 2026-11-23T17:03:39Z. Coverage: OSM coverage sparse · ferry data unavailable.*
