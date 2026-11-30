@@ -1,28 +1,24 @@
-# Korčula — Complete Island Guide
-
-> Dubrovnik-Neretva County · 279 km²
-
-Korčula is a Croatian island in the Adriatic Sea. It has an area of 279 km2 (108 sq mi), is 46.8 km (29.1 mi) long and on average 7.8 km (4.8 mi) wide, and lies just off the Dalmatian coast. Its 15,522 inhabitants (2011) make it the second most populous Adriatic island after Krk. The population are almost entirely ethnic Croats (95.74%). The island is twinned with Rothesay in Scotland.
+# Korcula — Complete Island Guide
 
 ## Best Time to Visit
 
-**Best months:** June, August
-**Peak season (busy + hot):** July
+**Best months:** June
+**Peak season (busy + hot):** July, August
 
 | Month | Avg Temp | Rain Days | Sunshine (h/day) | Sea Temp |
 |-------|----------|-----------|------------------|----------|
-| January | 8.0°C | 11 | 6.5 | 15.7°C |
-| February | 8.6°C | 11 | 8.1 | 15.1°C |
-| March | 10.2°C | 12 | 9.2 | 15.1°C |
-| April | 13.3°C | 9 | 11.0 | 16.1°C |
-| May | 17.9°C | 9 | 12.2 | 18.8°C |
-| June | 23.7°C | 5 | 13.5 | 23.6°C |
-| **July** | 26.1°C | 3 | 13.7 | 25.9°C |
-| August | 26.0°C | 5 | 12.9 | 26.6°C |
-| September | 21.4°C | 7 | 10.6 | 25.5°C |
-| October | 17.1°C | 8 | 9.3 | 22.1°C |
-| November | 12.3°C | 12 | 6.8 | 19.6°C |
-| December | 9.4°C | 13 | 6.2 | 17.2°C |
+| January | 11.2°C | 11 | 6.4 | 14.6°C |
+| February | 11.5°C | 9 | 7.6 | 14.0°C |
+| March | 12.5°C | 9 | 9.3 | 14.2°C |
+| April | 14.3°C | 7 | 11.0 | 15.4°C |
+| May | 18.1°C | 8 | 12.3 | 18.4°C |
+| June | 23.0°C | 3 | 13.4 | 23.3°C |
+| **July** | 25.6°C | 4 | 13.6 | 26.1°C |
+| **August** | 25.9°C | 4 | 12.7 | 26.3°C |
+| September | 23.0°C | 9 | 10.4 | 24.6°C |
+| October | 19.7°C | 8 | 9.1 | 21.6°C |
+| November | 15.3°C | 12 | 6.4 | 18.9°C |
+| December | 12.9°C | 13 | 5.7 | 16.3°C |
 
 ## Practical Information
 
@@ -31,4 +27,4 @@ Korčula is a Croatian island in the Adriatic Sea. It has an area of 279 km2 (1
 - **Recommended stay:** Day trip or 1 night
 
 ---
-*Data sourced from OpenStreetMap, Open-Meteo, Jadrolinija, and Wikipedia. Generated: 2026-11-23T17:03:39Z. Coverage: OSM coverage sparse · ferry data unavailable.*
+*Data sourced from OpenStreetMap, Open-Meteo, Jadrolinija, and Wikipedia. Generated: 2026-11-30T18:01:08Z. Coverage: OSM coverage sparse · ferry data unavailable.*
